@@ -1,0 +1,3 @@
+C:\Users\USER\Documents\C++_CICLO II\Semana 9\GestionEmpleados\GestionEmpleados\x64\Debug\GestionEmpleados.vcxproj.AssemblyReference.cache
+C:\Users\USER\Documents\C++_CICLO II\Semana 9\GestionEmpleados\GestionEmpleados\x64\Debug\GestionEmpleados.FrmEmpleados.resources
+C:\Users\USER\Documents\C++_CICLO II\Semana 9\GestionEmpleados\GestionEmpleados\x64\Debug\GestionEmpleados.vcxproj.GenerateResource.cache
